@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariswamy Pillai - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-mode">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Mariswamy Pillai</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+                <span class="sun-icon">☀️</span>
+                <span class="moon-icon">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="profile-image-container">
+                    <img src="PXL_20240918_124334983.jpg" alt="Mariswamy Pillai" class="profile-image">
+                </div>
+                <h1 class="hero-title">Mariswamy Pillai</h1>
+                <p class="hero-subtitle">Software Architect</p>
+                <p class="hero-description">10+ years of technical experience in application development with specialization in e-commerce domain</p>
+                <button id="cta-button" class="cta-button">Get In Touch</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I am a Software Architect with over 10 years of technical experience in application development, 
+                        specializing in the e-commerce domain. I'm an expert in Commerce Tools, ATG Implementation, Java, 
+                        Spring Development, and Platform Migration from monolithic to microservices architecture.
+                    </p>
+                    <p>
+                        I have extensive DevOps experience in automating software installation using Ansible, Vagrant, 
+                        Jenkins, Docker, Kubernetes, and Helm. My proven expertise includes platform migration from 
+                        monolithic to microservices architecture with hands-on CommerceTools implementation and Kubernetes orchestration.
+                    </p>
+                </div>
+                <div class="skills-section">
+                    <h3>Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4>Core Technologies</h4>
+                            <p>Java, Spring, WebLogic, Tomcat, ATG, CommerceTools, Docker, Kubernetes, Helm, Python</p>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Web Development</h4>
+                            <p>HTML5, XML, JavaScript, Ajax, JSON, CSS</p>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Cloud & DevOps</h4>
+                            <p>GCP, AWS (EKS, EC2, CodeArtifact), Ansible, Jenkins, Git, SVN</p>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Database</h4>
+                            <p>Oracle DB, MongoDB</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80" alt="Cloud Architecture" class="project-image">
+                    </div>
+                    <div class="project-icon">🚀</div>
+                    <h3>Platform Migration: ATG to CommerceTools</h3>
+                    <p class="project-tech">Microservices Architecture | AWS EKS | Spring Boot</p>
+                    <p class="project-description">
+                        Led the migration of e-commerce platform from monolithic ATG architecture to microservices 
+                        architecture using CommerceTools. Designed and architected CommerceTools SAAS product integration, 
+                        implemented multiple Spring Boot microservices, and deployed them on AWS EKS using Kubernetes and Helm.
+                    </p>
+                    <ul class="project-features">
+                        <li>Microservices architecture design</li>
+                        <li>Kubernetes orchestration on AWS EKS</li>
+                        <li>CI/CD pipeline implementation</li>
+                        <li>Data migration with ETL processes</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80" alt="Mobile App Development" class="project-image">
+                    </div>
+                    <div class="project-icon">📱</div>
+                    <h3>Android App Migration to CommerceTools</h3>
+                    <p class="project-tech">Android | Spring Boot | REST APIs | Performance Optimization</p>
+                    <p class="project-description">
+                        Spearheaded the migration of The Vitamin Shoppe mobile application from ATG platform to CommerceTools. 
+                        Led Android team in migrating APIs from legacy ATG endpoints to modern microservice-based Spring Boot APIs 
+                        with performance optimizations and enhanced user experience.
+                    </p>
+                    <ul class="project-features">
+                        <li>API migration to microservices</li>
+                        <li>Performance optimization</li>
+                        <li>Cross-functional team coordination</li>
+                        <li>Enhanced mobile UX</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80" alt="Global Network" class="project-image">
+                    </div>
+                    <div class="project-icon">🌐</div>
+                    <h3>Geo-targeted Messaging System</h3>
+                    <p class="project-tech">Microservices | Kubernetes | GCP | CI/CD</p>
+                    <p class="project-description">
+                        Implemented a geo-targeted messaging system as a microservice deployed via Kubernetes in GCP with CI/CD. 
+                        This system enables location-based messaging capabilities for the e-commerce platform, improving user 
+                        engagement and personalization.
+                    </p>
+                    <ul class="project-features">
+                        <li>Microservice architecture</li>
+                        <li>Kubernetes deployment on GCP</li>
+                        <li>Automated CI/CD pipeline</li>
+                        <li>Location-based personalization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <a href="mailto:ms.mariswamy@gmail.com">ms.mariswamy@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <span>+91 9029255280</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <span>Badlapur, Thane, India</span>
+                    </div>
+                </div>
+                <div class="education-section">
+                    <h3>Education & Certifications</h3>
+                    <div class="education-item">
+                        <h4>Bachelor of Engineering (EXTC)</h4>
+                        <p>Dilkap Research Institute of Engineering, Mumbai University</p>
+                    </div>
+                    <div class="education-item">
+                        <h4>Postgraduate Diploma in Advanced Computing</h4>
+                        <p>CDAC Mumbai</p>
+                    </div>
+                    <div class="certifications">
+                        <h4>Certifications</h4>
+                        <ul>
+                            <li>Commerce Tools Certified Associate Java Developer (2022)</li>
+                            <li>Certified Composable Commerce Developer (2024)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Mariswamy Pillai. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
